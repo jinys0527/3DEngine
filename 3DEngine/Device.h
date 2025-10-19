@@ -9,5 +9,6 @@ public:
 private:
 	ComPtr<ID3D11Device>		 m_Device;
 	ComPtr<ID3D11DeviceContext>  m_DXDC;
+	D3D_FEATURE_LEVEL m_FeatureLevels = D3D_FEATURE_LEVEL_11_0;
 };
 
